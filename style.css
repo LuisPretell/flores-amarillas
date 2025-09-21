@@ -1,0 +1,202 @@
+body {
+    background-color: #ffe6f2; /* Rosa pastel */
+    font-family: 'Pacifico', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    color: #4b0082; /* Morado oscuro */
+    text-align: center;
+}
+
+.container {
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s ease-in-out;
+    position: relative;
+    z-index: 10;
+}
+
+.hidden {
+    display: none !important;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+input {
+    padding: 0.8rem;
+    font-size: 1.2rem;
+    border: 2px solid #ff69b4; /* Rosa intenso */
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-family: 'Pacifico', cursive;
+    color: #4b0082;
+}
+
+button {
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Pacifico', cursive;
+    margin-top: 1rem;
+}
+
+button:hover {
+    background-color: #ff1493; /* Rosa más oscuro */
+}
+
+.error-message {
+    color: red;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.title-animation {
+    font-size: 3rem;
+    animation: fadeInScale 2s ease-in-out forwards;
+}
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: scale(0.5); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.hearts-container, .flowers-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.heart {
+    position: absolute;
+    font-size: 2rem;
+    color: #ff69b4;
+    animation: floatHeart 10s ease-in-out infinite;
+    opacity: 0;
+}
+
+@keyframes floatHeart {
+    0% { opacity: 0; transform: translateY(100vh) scale(0.5); }
+    50% { opacity: 1; transform: translateY(0) scale(1.2); }
+    100% { opacity: 0; transform: translateY(-100vh) scale(0.5); }
+}
+
+.flower {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #ffd700;
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(255, 215, 0, 0.7);
+    animation: fallFlower 15s linear infinite;
+    opacity: 0;
+}
+
+@keyframes fallFlower {
+    0% { opacity: 0; transform: translateY(-5vh) scale(0.5); }
+    20% { opacity: 0.7; }
+    100% { opacity: 0; transform: translateY(105vh) scale(1); }
+}
+
+/* Estilos del ramo */
+#bouquet-container {
+    background-color: transparent;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Estilo para el cuadro dorado */
+.golden-frame {
+    position: relative;
+    padding: 30px;
+    border: 8px solid;
+    border-image: linear-gradient(45deg, #FFD700, #DAA520, #B8860B) 1;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.8), inset 0 0 10px rgba(255, 215, 0, 0.5);
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(50px);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.bouquet {
+    position: relative;
+    width: 350px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bouquet-base {
+    position: absolute;
+    bottom: -100px;
+    width: 200px;
+    height: 100px;
+    background: linear-gradient(to top, #4CAF50, #8BC34A);
+    border-radius: 50% 50% 20px 20px / 60% 60% 20px 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 0;
+}
+
+.sunflower-group {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sunflower-stem {
+    position: absolute;
+    background-color: #6b8e23;
+    width: 8px;
+    height: 150px;
+    bottom: -100px;
+    transform-origin: center top;
+    border-radius: 4px;
+    z-index: 1;
+}
+
+.sunflower-leaf {
+    position: absolute;
+    background-color: #8bc34a;
+    width: 40px;
+    height: 80px;
+    border-radius: 50% 0;
+    transform-origin: bottom center;
+    z-index: 2;
+}
+
+.sunflower-head {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #8b4513;
+    border: 15px solid #ffd700;
+    box-shadow: 0 0 0 5px #ffc9a8;
+    z-index: 3;
+}

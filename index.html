@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores Amarillas para ti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hearts-container" id="hearts-container"></div>
+    <div class="flowers-container" id="flowers-animation"></div>
+    
+    <div class="container" id="initial-container">
+        <h1>¿Para quién son estas flores? 🌼</h1>
+        <input type="text" id="name-input" placeholder="Ingresa tu nombre...">
+        <button id="send-button">Enviar</button>
+        <p id="error-message" class="error-message"></p>
+    </div>
+
+    <div class="container hidden" id="flowers-message-container">
+        <h1 class="title-animation">Para la única e inigualable mi princesita Mayi ❤️</h1>
+        <button id="show-bouquet-button">Aprieta aquí &lt;3</button>
+    </div>
+
+    <div class="container hidden" id="bouquet-container">
+        <h1 class="title-animation">¡Para ti, mi amor! 💐</h1>
+        <div class="golden-frame">
+            <div class="bouquet">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
